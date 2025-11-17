@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gobblet Game</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 Gobblet Game</h1>
+            <p class="subtitle">Stack and Win!</p>
+        </header>
+
+        <div class="game-wrapper">
+            <!-- Game Info Panel -->
+            <div class="info-panel">
+                <div class="status-card">
+                    <h3>Game Status</h3>
+                    <div id="status" class="status">Connecting...</div>
+                    <div id="playerInfo" class="player-info"></div>
+                    <div id="turnInfo" class="turn-info"></div>
+                </div>
+
+                <div class="instructions-card">
+                    <h3>How to Play</h3>
+                    <ul>
+                        <li>Get 4 in a row to win!</li>
+                        <li>Click a piece from your reserve</li>
+                        <li>Click a board space to place it</li>
+                        <li>Larger pieces can cover smaller ones</li>
+                        <li>You can move pieces already on the board</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Game Board -->
+            <div class="game-area">
+                <div id="reserve-player1" class="reserve reserve-top">
+                    <h3>Player 1 Reserve</h3>
+                    <div class="reserve-pieces"></div>
+                </div>
+
+                <canvas id="gameCanvas" width="600" height="600"></canvas>
+
+                <div id="reserve-player2" class="reserve reserve-bottom">
+                    <h3>Player 2 Reserve</h3>
+                    <div class="reserve-pieces"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="joinBtn" class="btn btn-primary">Join Game</button>
+            <button id="resetBtn" class="btn btn-secondary" style="display: none;">New Game</button>
+        </div>
+    </div>
+
+    <script src="static/js/game.js"></script>
+</body>
+</html>
